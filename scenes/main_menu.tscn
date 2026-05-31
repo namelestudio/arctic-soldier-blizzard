@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://bvpmjrv3yk2mh"]
+
+[ext_resource type="Texture2D" uid="uid://6nt5mcm178ef" path="res://assets/art/winter-background.png" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://c6qnlg7yubjw5" path="res://scenes/main_menu.gd" id="1_wu84c"]
+[ext_resource type="FontFile" uid="uid://dp7sby8qyqobq" path="res://assets/style/KodeMono-Bold.ttf" id="2_ekxnf"]
+[ext_resource type="StyleBox" uid="uid://brg8y5dwyynee" path="res://src/ui/primary-button-box.tres" id="3_bqqt6"]
+
+[sub_resource type="Theme" id="Theme_wu84c"]
+Label/constants/outline_size = 5
+Label/font_sizes/font_size = 96
+Label/fonts/font = ExtResource("2_ekxnf")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+content_margin_left = 10.0
+content_margin_top = 0.0
+content_margin_right = 10.0
+content_margin_bottom = 0.0
+bg_color = Color(1, 1, 1, 0.6156863)
+
+[sub_resource type="Theme" id="Theme_bqqt6"]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
+Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+Button/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_outline_color = Color(0, 0, 0, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_disabled_color = Color(1, 1, 1, 0.4)
+Button/colors/icon_focus_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_color = Color(1, 1, 1, 1)
+Button/colors/icon_hover_pressed_color = Color(1, 1, 1, 1)
+Button/colors/icon_normal_color = Color(1, 1, 1, 1)
+Button/colors/icon_pressed_color = Color(1, 1, 1, 1)
+Button/constants/align_to_largest_stylebox = 0
+Button/constants/h_separation = 4
+Button/constants/icon_max_width = 0
+Button/constants/outline_size = 5
+Button/font_sizes/font_size = 64
+Button/fonts/font = ExtResource("2_ekxnf")
+Button/styles/hover = SubResource("StyleBoxFlat_bqqt6")
+Button/styles/normal = ExtResource("3_bqqt6")
+
+[node name="MainMenu" type="Control" unique_id=2117857205]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wu84c")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=645002250]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer" unique_id=1048706136]
+layout_mode = 2
+texture = ExtResource("1_l6cm7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/TextureRect" unique_id=197160816]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -345.5
+offset_top = -238.0
+offset_right = 345.5
+offset_bottom = 238.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=495639000]
+layout_mode = 2
+theme = SubResource("Theme_wu84c")
+text = "ARCTIC SOLDIER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title2" type="Label" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=1940073397]
+layout_mode = 2
+theme = SubResource("Theme_wu84c")
+theme_override_font_sizes/font_size = 48
+text = "ARCTIC SOLDIER: BLIZZARD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=1141038572]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=665693170]
+layout_mode = 2
+theme = SubResource("Theme_bqqt6")
+text = "START"
+
+[node name="Button2" type="Button" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=2047891993]
+layout_mode = 2
+theme = SubResource("Theme_bqqt6")
+text = "LOAD GAME"
+
+[node name="Button3" type="Button" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=1277595603]
+layout_mode = 2
+theme = SubResource("Theme_bqqt6")
+text = "SETTINGS"
+
+[node name="Button4" type="Button" parent="PanelContainer/TextureRect/VBoxContainer" unique_id=43242507]
+layout_mode = 2
+theme = SubResource("Theme_bqqt6")
+text = "EXIT"
+
+[node name="Label" type="Label" parent="." unique_id=112420411]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -960.0
+offset_top = -23.0
+offset_right = 960.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "v.0.1"
+vertical_alignment = 1
