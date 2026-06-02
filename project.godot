@@ -15,14 +15,19 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="arctic-soldier-blizzard"
-run/main_scene="uid://bvpmjrv3yk2mh"
+run/main_scene="uid://cnh1nqs7xo3ur"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="uid://bnghkxocjtwwr"
+
+[autoload]
+
+AudioManager="*uid://b507oimk5k8wn"
 
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
+window/size/mode=3
 
 [rendering]
 
